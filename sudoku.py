@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 def es_cuadrada(sudoku):
     assert isinstance(sudoku, list), "sudoku tiene que ser una lista"  # precondición
     numero_filas = len(sudoku)  # cuántas filas tiene
@@ -70,6 +71,12 @@ def check_sudoku(sudoku):
         TypeError,
     ):  # si sudoku no es una lista (assert) o tiene datos raros (TypeError)
         return False  # no es un sudoku válido, pero el programa NO se rompe
+=======
+
+
+
+
+>>>>>>> 13cce77 (feat: :sparkles: (casos_test) Añadir carpeta de casos test)
 
 
 if __name__ == "__main__":
